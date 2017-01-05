@@ -11,7 +11,7 @@ Install Windows 10 anniversary edition.
 
 Enable Bash for Windows: http://www.omgubuntu.co.uk/2016/08/enable-bash-windows-10-anniversary-update
 
-install software request (ubuntu&windows linux bash)
+`install software request (ubuntu&windows linux bash)
 sudo apt-get install software-properties-common
 sudo add-apt-repository ppa:bitcoin/bitcoin
 sudo apt-get update
@@ -22,7 +22,7 @@ sudo apt-get install libminiupnpc-dev
 
 create config files for daemon
 mkdir -p ~/.nxcoin
-nano ~/.nxcoin/nxcoin.conf
+nano ~/.nxcoin/nxcoin.conf`
 
 daemon=1
 rpcuser=user
